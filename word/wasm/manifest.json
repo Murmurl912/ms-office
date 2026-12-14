@@ -1,0 +1,15 @@
+{
+  "build": "Pinned Microsoft Office Online client",
+  "baseUrl": "https://res.public.onecdn.static.microsoft/officeonline/hashed/",
+  "assets": [
+    {"file":"main.js","route":"a713dfbb4f7d1a65/wordeditords.js","sha256":"a713dfbb4f7d1a65e7763e7b61c8d57593b93ae043a7bb73c3e8aadd7af92528"},
+    {"file":"wlad.js","route":"911e5904b828943c/wordeditords.wladpagelayout.js","sha256":"911e5904b828943ceecfe5f2bf3d2879330230d3401f212c90f810376f0a09a2"},
+    {"file":"line-core.wasm","route":"d16ce6ac2bcc6098/linelayout-corewithmemory.wasm","sha256":"d16ce6ac2bcc6098a04b1b1afb2df751c1cb66a4ef924e10475ef119acac3820"},
+    {"file":"page-core.wasm","route":"55183e6d878e64b5/linelayout-core-justpagelayout.wasm","sha256":"55183e6d878e64b57099e3c99d877bb5cd49903a6d1951bd2c8164efaca574ee"},
+    {"file":"box4.dll1.js","route":"a7a6b3b5ef43579e/wordeditords.box4.dll1.js","sha256":"a7a6b3b5ef43579e92ea2bccde204d0dcb61a0e79907e92f10e824c9aa9aafd6"},
+    {"file":"box4.dll2.js","route":"435757e37b99b50f/wordeditords.box4.dll2.js","sha256":"435757e37b99b50f7e940dc8a235df4559076f236a845f48de4406c9ac31567c"},
+    {"file":"box4.dll3.js","route":"6375e4e2861f51e6/wordeditords.box4.dll3.js","sha256":"6375e4e2861f51e63e3949d2d596e085d8faf1740e73c6a5a03a8b50c10ff8c7"},
+    {"file":"common.js","route":"68e62390ca03c976/wordeditords.common.js","sha256":"68e62390ca03c9768b4a40e5d35a886ddbd6ef555a878d40331ce7dfffb0bba8"},
+    {"file":"gc2inline.js","route":"7c42f6bbc8fe3b73/wordeditords.gc2inline.js","sha256":"7c42f6bbc8fe3b73c1acec70780941e1b3d35acde42d7562d5e3c082f37eca0c"}
+  ]
+}

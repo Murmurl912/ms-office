@@ -1,0 +1,7 @@
+{
+  "name": "@ms-office/word-web-engine",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone deobfuscated TypeScript Microsoft Word Web layout, pagination, hit-testing, and SVG rendering reference engine"
+}
