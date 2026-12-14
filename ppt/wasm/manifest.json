@@ -1,0 +1,24 @@
+{
+  "build": "20261209.12 (Pinned Microsoft PowerPoint for the Web client)",
+  "baseUrl": "https://res.public.onecdn.static.microsoft/officeonline/hashed/",
+  "assets": [
+    {
+      "file": "textlayout_opt.wasm",
+      "bytes": 8181606,
+      "sha256": "8ff0f0f72e209e677c41537ee6a02bde1d7be3d596fe68910b73fd2fb3962fe7",
+      "route": "8ff0f0f72e209e67/textlayout_opt.wasm"
+    },
+    {
+      "file": "textlayout.data",
+      "bytes": 4036918,
+      "sha256": "9d8149de1720cf8108494a7eb792ba33a0f77471b8b8c448a746e62e95b4d833",
+      "route": "9d8149de1720cf81/textlayout.data"
+    },
+    {
+      "file": "textlayout.wordbreak.data",
+      "bytes": 247046,
+      "sha256": "84050fc572e3bb71bafe7b17c8cc4b3d42ede23e4dce94fcf9f733ff193f941c",
+      "route": "84050fc572e3bb71/textlayout.wordbreak.data"
+    }
+  ]
+}

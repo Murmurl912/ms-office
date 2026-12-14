@@ -1,0 +1,10 @@
+{
+  "name": "ppt-web-offline-engine",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "PowerPoint Web offline Wasm text layout, geometry, table, SmartArt, chart & vector SVG engine",
+  "scripts": {
+    "cli": "node ./ts/cli.ts"
+  }
+}
